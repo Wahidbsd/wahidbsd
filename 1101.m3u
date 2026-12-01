@@ -1,79 +1,19 @@
 #EXTM3U
-
-# ============ BEIN LOCAL - بي ان سبورت ============
-#EXTINF:-1 tvg-id="676985" tvg-name=" dcr 12 " group-title="SPORT - رياضة",youm 7
-https://cdnvid.dramalvr.com/hls/SuSsiCc9Hb_6af876b4dbc93/playlist_720p.m3u8
-#EXTINF:-1 tvg-id="677003" tvg-name="Days 11 " group-title="SPORT - رياضة",youm 8 من خداع
-https://cdnvid.dramalvr.com/hls/0uqqtOs4f8_6af86c351b243/playlist_720p.m3u8
-#EXTINF:-1 tvg-id="676994" tvg-name="happy anding 4" group-title="SPORT - رياضة",beIN SPORm3u8 1 (N) - HEVC
-https://cdnvid.dramalvr.com/hls/Fj9pmPiP2Q_6aff20df305b0/playlist_720p.m3u8Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=f9ac8fc6edf9517c4300a1f962c36286%2F20261118%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261118T182530Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Signature=32c5601efd8c2a843bffa597e255c319998f9279f5a33c7364ac565ef6ee6f05
-#EXTINF:-1 tvg-id="676986" tvg-name="gaurd  9- HEVC" group-title="SPORT - رياضة",beIN SPORm3u8 2 (G) - HEVC
-https://cdnvid.dramalvr.com/hls/le5FWxoYnS_6b01905a88f0e/playlist_720p.m3u8
-#EXTINF:-1 tvg-id="677004" tvg-name="ok mdam - HEVC" group-title="SPORT - رياضة",beIN SPORm3u8 2 (F) - HEVC
-https://cdnvid.dramalvr.com/hls/FE3Lhwi531_6afaf36abf704/playlist_720p.m3u8
-#EXTINF:-1 tvg-id="677001" tvg-name="Link2link  " group-title="SPORT - رياضة",beIN SPORm3u8 2 (F) - HEVC
-https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1100.m3u
-
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS UHD",my guard 10
-https://cdnvid.dramalvr.com/hls/ZaekQ7XFp3_6b02a808a57ac/playlist_720p.m3u8
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS UHD",┃AR┃ gaurd 6
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=798789&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS UHD",┃AR┃ BEIN SPORTS 5 UHD
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=798790&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS UHD",┃AR┃ BEIN SPORTS 6 UHD
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=798791&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS UHD",┃AR┃ BEIN SPORTS 7 UHD
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=798792&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS UHD",┃AR┃ BEIN SPORTS 8 UHD
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=798793&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS UHD",┃AR┃ BEIN SPORTS 9 UHD
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=798794&extension=ts
-#EXTM3U url-tvg="https://iptv-org.github.io/iptv/index.m3u"
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS",┃AR┃ BEIN SPORTS 1
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=242242&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS",┃AR┃ BEIN SPORTS 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=242241&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS",┃AR┃ BEIN SPORTS 3
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=242240&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS",┃AR┃ BEIN SPORTS 4
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=242239&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS",┃AR┃ BEIN SPORTS 5
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=242238&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS",┃AR┃ BEIN SPORTS 6
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=242237&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS",┃AR┃ BEIN SPORTS 7
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=242236&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS",┃AR┃ BEIN SPORTS 8
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=242235&extension=ts
-#EXTINF:-1 group-title="┃AR┃ BEIN SPORTS",┃AR┃ BEIN SPORTS 9
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=242234&extension=ts
-
-#EXTM3U
-#EXTINF:-1,*BEIN SPORTS 1*
-https://vg162.adcdsd123321.shop/7.m3u8
-#EXTINF:-1,*BEIN SPORTS 2*
-https://vg162.adcdsd123321.shop/8.m3u8
-#EXTINF:-1,*BEIN SPORTS 3*
-https://vg162.adcdsd123321.shop/9.m3u8
-#EXTINF:-1,*BEIN SPORTS 4*
-https://vg162.adcdsd123321.shop/10.m3u8
-#EXTINF:-1,*BEIN SPORTS 5*
-https://vg162.adcdsd123321.shop/11.m3u8
-#EXTINF:-1,*BEIN SPORTS 6*
-https://vg162.adcdsd123321.shop/6.m3u8
-#EXTINF:-1,*BEIN SPORTS 7*
-https://vg162.adcdsd123321.shop/14.m3u8
-#EXTINF:-1,*BEIN SPORTS 8*
-https://vg162.adcdsd123321.shop/16.m3u8
-#EXTINF:-1,*BEIN SPORTS 9*
-https://vg162.adcdsd123321.shop/17.m3u8
-#EXTINF:-1,*BEIN SPORTS 1*
-https://vg162.adcdsd123321.shop/1.m3u8
-#EXTINF:-1,*BEIN SPORTS 2*
-https://vg162.adcdsd123321.shop/2.m3u8
-#EXTINF:-1,*BEIN SPORTS 3*
-https://vg162.adcdsd123321.shop/3.m3u8
-#EXTINF:-1,*BEIN SPORTS 4*
-https://vg162.adcdsd123321.shop/4.m3u8
-#EXTINF:-1,*BEIN SPORTS 5*
-https://vg162.adcdsd123321.shop/5.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 1 NM
+http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/233883.ts
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_2.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 2 NM
+http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/233884.ts
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_3.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 3 NM
+http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/233885.ts
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_4.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 4 NM
+http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/233886.ts
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_5.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 5 NM
+http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/233887.ts
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_6.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 6 NM
+http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/233888.ts
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_7.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 7 NM
+http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/233889.ts
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_8.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 8 NM
+http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/233890.ts
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_9.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 9 NM
+http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/233891.ts
