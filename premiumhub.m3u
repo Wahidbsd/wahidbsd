@@ -1,0 +1,461 @@
+﻿#EXTM3U
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c62a74fb061d7ccf.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936869&extension=ts&play_token=Wyd8tfAmfj
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c62a74fb061d7ccf.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936870&extension=ts&play_token=MMNm8YUTMX
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c62a74fb061d7ccf.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936871&extension=ts&play_token=QEUX7hhjGY
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f76801453ab1aaac.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ CINEMA FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936874&extension=ts&play_token=5s05ujmvFp
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f76801453ab1aaac.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936875&extension=ts&play_token=7CVHZaP5Qi
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f76801453ab1aaac.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ CINEMA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936876&extension=ts&play_token=RrPU96LMaD
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43dec1157f601d68.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ SERIES FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936877&extension=ts&play_token=Yx9agAalXN
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43dec1157f601d68.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ SERIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936878&extension=ts&play_token=MC2gbq8PBr
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43dec1157f601d68.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ SERIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936879&extension=ts&play_token=tJUAQpvbpf
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ff376d4d4e811354.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ BOX OFFICE FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936872&extension=ts&play_token=oaPyxZImhX
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_491de3cd1362d444.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ GRAND ECRAN FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936880&extension=ts&play_token=BtERAiOIPE
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_491de3cd1362d444.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ CANAL+ GRAND ECRAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936881&extension=ts&play_token=eEKoEjLjI1
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_180e75ddd1d89e5a.png" group-title="[LIVE]- FR┃ MY CANAL+",FR┃ ACTION FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=936882&extension=ts&play_token=f8wuayF2VK
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed257b4d8250218b.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL+ FOOT FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941405&extension=ts&play_token=phXNci1meX
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed257b4d8250218b.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL+ FOOT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941406&extension=ts&play_token=K5uwkNcPZs
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed257b4d8250218b.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL+ FOOT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941407&extension=ts&play_token=ReOQiMTVRC
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7608653ce5732a5b.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL + SPORT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941409&extension=ts&play_token=PG8CcnAuFZ
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7608653ce5732a5b.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL + SPORT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941410&extension=ts&play_token=rp7hliwEAy
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0a6082988b4ef86b.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL+ 360 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941411&extension=ts&play_token=OTNugCTb6p
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0a6082988b4ef86b.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL+ 360 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941412&extension=ts&play_token=L9VhnHrw3z
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0a6082988b4ef86b.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL+ 360
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941413&extension=ts&play_token=M9D0kYUbMB
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1ac9e801468b449c.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL+ PREMIER LEAGUE FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941414&extension=ts&play_token=qwDp2NxERB
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1ac9e801468b449c.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL+ PREMIER LEAGUE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941415&extension=ts&play_token=wl7NDcblrd
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1ac9e801468b449c.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAL+ PREMIER LEAGUE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941416&extension=ts&play_token=9KGX0knW78
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c531b69c0c38fb0a.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAl+ CHAMPIONS LEAGUE FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941625&extension=ts&play_token=E1CdgSjh6h
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c531b69c0c38fb0a.png" group-title="[LIVE]- FR┃ MY CANAL+ SPORT",FR┃ CANAl+ CHAMPIONS LEAGUE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941624&extension=ts&play_token=owUaeK4hPH
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2a62c70a1646bc5c.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941417&extension=ts&play_token=R54zC5rRc7
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2a62c70a1646bc5c.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941418&extension=ts&play_token=WCU1QyRp4w
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7b7082350f897904.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941421&extension=ts&play_token=HwaT6DflnF
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7b7082350f897904.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941422&extension=ts&play_token=AX6G6ogFg8
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4590cba2c23b00fc.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941423&extension=ts&play_token=yLkYaD5Nc7
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4590cba2c23b00fc.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941424&extension=ts&play_token=4A4sGPqBMj
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4590cba2c23b00fc.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941425&extension=ts&play_token=iR5gb2VY2m
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_12dd3fcd76bd3621.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS MAX 4 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941426&extension=ts&play_token=oE6Z4ZckUa
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a9f001603813d92b.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS MAX 5 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941427&extension=ts&play_token=iDPNxFVS7O
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_957633e031e49f60.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS MAX 7 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941429&extension=ts&play_token=BJxyqqBIov
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb9836b9eae84224.png" group-title="[LIVE]- FR┃ BEIN SPORTS",FR┃ BEIN SPORTS MAX 8 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941430&extension=ts&play_token=qJ93orPnsF
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941442&extension=ts&play_token=Upru6TZP0z
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941461&extension=ts&play_token=Wob3V5Vntd
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941443&extension=ts&play_token=X1SLc6tdID
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941462&extension=ts&play_token=aECxgzTB6g
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941444&extension=ts&play_token=L8HtL6k8Ha
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 4 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941445&extension=ts&play_token=1f78vOUdFb
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 5 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941465&extension=ts&play_token=048j9e62jI
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 6 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941447&extension=ts&play_token=tIb4WCikMf
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 6 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941466&extension=ts&play_token=tu66bF0Cnz
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 7 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941448&extension=ts&play_token=Z7YFNKbYoE
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94c84723b727850c.png" group-title="[LIVE]- FR┃ CANAL+ LIVE",FR┃ CANAL+ LIVE 7 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941467&extension=ts&play_token=2JgKuBr23j
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ab8d9c6306288358.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS NEWS FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1880&extension=ts&play_token=uSS2dlr6ei
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ab8d9c6306288358.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORT NEWS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=174431&extension=ts&play_token=38sp2lrEv5
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb2ad0d23cb6a636.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS PRIME FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1142146&extension=ts&play_token=XU7Syl9OQy
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb2ad0d23cb6a636.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS PRIME HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1874&extension=ts&play_token=61gNGrRgYA
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb2ad0d23cb6a636.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS PRIME SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1648351&extension=ts&play_token=6c7pGKWLUj
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0cb445cb59755d7a.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS START FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=56829&extension=ts&play_token=2aUNwBU9sL
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0cb445cb59755d7a.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS START HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=174254&extension=ts&play_token=mo1Vpt1DkU
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0cb445cb59755d7a.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS START SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1648350&extension=ts&play_token=qhXYHTHO9a
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS LEAGUE 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=2276440&extension=ts&play_token=dUDOpxIF8W
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS LEAGUE 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=2276441&extension=ts&play_token=YA28c2nTJ5
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS PREMIER LEAGUE FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1879&extension=ts&play_token=lanofwc7LJ
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS PREMIER LEAGUE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=663683&extension=ts&play_token=f2KIWE3VYE
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS PREMIER LEAGUE SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1648349&extension=ts&play_token=ZHcpO6eywG
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_475324a64369b233.png" group-title="[LIVE]- GR┃ NOVA SPORTS",GR┃ NOVA SPORTS 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=173185&extension=ts&play_token=kGZitOvaKN
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1648352&extension=ts&play_token=oF053uqgEs
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT LEAGUE 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1977050&extension=ts&play_token=7FeDbOCCcW
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT LEAGUE 1 SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1977073&extension=ts&play_token=ledX2O4ua5
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT LEAGUE 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1977051&extension=ts&play_token=qSwQVujgzO
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT LEAGUE 2 SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1977074&extension=ts&play_token=nuvEDTbqA8
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT LEAGUE 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1977052&extension=ts&play_token=OdcHRVMeW0
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT LEAGUE 3 SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1977075&extension=ts&play_token=ANtHZOCnhq
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT LEAGUE 4 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1977053&extension=ts&play_token=sEJZrSxYlx
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT LEAGUE 4 SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1977076&extension=ts&play_token=sJTDR9dfhu
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT HIGHLIGHTS FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1891&extension=ts&play_token=LiTxMOjX7Y
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT HIGHLIGHTS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=671498&extension=ts&play_token=Cw2l1Ukb3K
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=174426&extension=ts&play_token=HnoGVLtq53
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1890&extension=ts&play_token=L7gIq3cssW
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b2f99b080a8168.png" group-title="[LIVE]- GR┃ MAGENTA SPORTS",GR┃ MAGENTA SPORT 1 SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=671508&extension=ts&play_token=Lj3wDCE4ft
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f363bd6f42078ff5.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",☰☰☰☰ UPDATE YOUR PLAYLIST ☰☰☰☰
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=557086&extension=ts&play_token=T89dn4sAFW
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY SCHEMA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=557088&extension=ts&play_token=uMTuppTqfR
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 1 |
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225709&extension=ts&play_token=fyksa6Df3e
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 2 |
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225708&extension=ts&play_token=u1scFiiIZO
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 3 |
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225707&extension=ts&play_token=agWBYAKv4O
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 4 |
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225706&extension=ts&play_token=KY6guRgnWp
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 5 |
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225705&extension=ts&play_token=NgTBcVGR5N
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 6 |
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225704&extension=ts&play_token=WdtgMDjZWg
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 7
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225703&extension=ts&play_token=lUl3bhgt7F
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 8
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225702&extension=ts&play_token=SIw80iecUk
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 9
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225701&extension=ts&play_token=wXFwFFJnDg
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="[LIVE]- NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 10
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=225700&extension=ts&play_token=7PgqnBO6Vc
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9c7af56565a4d3c8.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ NOW FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729144&extension=ts&play_token=5MgeD8PiHi
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9c7af56565a4d3c8.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ NOW HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729145&extension=ts&play_token=RvVl04vzt4
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_19d9744bff80e77a.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729134&extension=ts&play_token=sQ7IIyILIi
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_19d9744bff80e77a.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729135&extension=ts&play_token=XV7HhWZwxQ
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fd51817840e92070.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729136&extension=ts&play_token=gnvojvq6Ky
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fd51817840e92070.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729137&extension=ts&play_token=8RyxNjyNwY
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d1de84320d11fc07.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729138&extension=ts&play_token=rXgPaFFGQm
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d1de84320d11fc07.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729139&extension=ts&play_token=shBVC0ZxXU
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0d389e8d8d13992a.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 4 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729140&extension=ts&play_token=wZ1C7CojH1
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0d389e8d8d13992a.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729141&extension=ts&play_token=i7VZ6IU2YR
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_19d9744bff80e77a.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 5 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729142&extension=ts&play_token=KxgKD9tPm1
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_19d9744bff80e77a.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 5 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729143&extension=ts&play_token=JC6YjAHhb0
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6a851e5ffbbbfba2.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729146&extension=ts&play_token=xc7Cu7NpIS
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6a851e5ffbbbfba2.png" group-title="[LIVE]- PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729147&extension=ts&play_token=DawvkpXKqI
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_96ae28fbca63989b.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729162&extension=ts&play_token=3gLs6uUmw8
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_96ae28fbca63989b.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729163&extension=ts&play_token=L5ofqRivjh
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_91f77f6fd3ae5499.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729164&extension=ts&play_token=zmxxznFIj4
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_91f77f6fd3ae5499.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729165&extension=ts&play_token=CjloeA1Fs4
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_191f9b10f068a1ab.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729168&extension=ts&play_token=qfJiAM9P5z
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_191f9b10f068a1ab.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729169&extension=ts&play_token=0SWw5RjXTj
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_580600be8e1d2ccb.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT Fight FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729166&extension=ts&play_token=oUFbupuFUK
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_580600be8e1d2ccb.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT FIGHT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729167&extension=ts&play_token=QH7vpwnm1x
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0e6e4c21124f2027.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT PREMIUM 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729170&extension=ts&play_token=21VW181A2H
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0e6e4c21124f2027.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT PREMIUM 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729171&extension=ts&play_token=JhSVPQ7V2y
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8f20db09e3a6d892.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT PREMIUM 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729172&extension=ts&play_token=klVokE5bhy
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8f20db09e3a6d892.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT PREMIUM 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729173&extension=ts&play_token=VDtZ1fi2t1
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_496bcbb3b92ba3d0.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT EXTRA 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729174&extension=ts&play_token=RIE1CrmNs1
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_496bcbb3b92ba3d0.png" group-title="[LIVE]- PL┃ POLSAT SPORT",PL┃ POLSAT SPORT EXTRA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729175&extension=ts&play_token=phM9m0Upbr
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ee73ee123faebb2e.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729221&extension=ts&play_token=vjjrThjQu6
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ee73ee123faebb2e.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729222&extension=ts&play_token=7VPrE8BiI7
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ee73ee123faebb2e.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729223&extension=ts&play_token=hq8QQCFuYI
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_399167e9dadc6cb9.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729224&extension=ts&play_token=6T4SlFBpxp
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_399167e9dadc6cb9.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729225&extension=ts&play_token=J93L0PIAlU
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_399167e9dadc6cb9.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729226&extension=ts&play_token=Mk8ctoPiDb
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_39870c7e0c73c4cb.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729227&extension=ts&play_token=PI4SGtEp4g
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_39870c7e0c73c4cb.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729228&extension=ts&play_token=4h8syLzpML
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_39870c7e0c73c4cb.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729229&extension=ts&play_token=lbpG1yFHGK
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3a96b7cf3a953b89.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 4 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729230&extension=ts&play_token=ow118aTIoh
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3a96b7cf3a953b89.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729231&extension=ts&play_token=w5SOq91erF
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3a96b7cf3a953b89.png" group-title="[LIVE]- PL┃ ELEVEN SPORTS",PL┃ ELEVEN SPORTS 4
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1729232&extension=ts&play_token=cmUty35glS
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0d590e85a468c9fd.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ #VAMOS FHD HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587504&extension=ts&play_token=pFBwVPjSlZ
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0d590e85a468c9fd.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ #VAMOS FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897397&extension=ts&play_token=EFQJJI5a6s
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0d590e85a468c9fd.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ #VAMOS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897398&extension=ts&play_token=im4kwa2ujX
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0d590e85a468c9fd.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ #VAMOS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897399&extension=ts&play_token=9OxC9JUISu
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_10f2d72654c63dc5.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ ELLAS #V FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897400&extension=ts&play_token=sBVS8M31No
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_10f2d72654c63dc5.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ ELLAS #V HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897401&extension=ts&play_token=s18hQzHa4y
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_10f2d72654c63dc5.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ ELLAS #V
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897402&extension=ts&play_token=IWMyhyVZBs
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_75fb3fec5c6a107e.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ PLUS+ FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897403&extension=ts&play_token=fnbbGz1SDn
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_75fb3fec5c6a107e.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ PLUS+ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897404&extension=ts&play_token=laBbeH8jw7
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_75fb3fec5c6a107e.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ PLUS+
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897405&extension=ts&play_token=6bmw4giAhN
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_75fb3fec5c6a107e.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ PLUS+ 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897406&extension=ts&play_token=xfw4Lja7k4
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_75fb3fec5c6a107e.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ PLUS+ 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897407&extension=ts&play_token=Zw7MDZ0UMs
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_75fb3fec5c6a107e.png" group-title="[LIVE]- ES┃ M+ VAMOS",ES┃ M+ PLUS+ 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897408&extension=ts&play_token=oZEHzwEhI2
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES FHD HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587343&extension=ts&play_token=xQtyRCTlpR
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587342&extension=ts&play_token=DUUtPEPvPo
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587341&extension=ts&play_token=kOq67YwTA9
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587340&extension=ts&play_token=weFdNd6mId
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587339&extension=ts&play_token=GtnZvA9xlP
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587338&extension=ts&play_token=W7SxqnGz90
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587337&extension=ts&play_token=nmLSUhNaUp
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587336&extension=ts&play_token=UQPhPaRa8j
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 4
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587335&extension=ts&play_token=izzFBab0oW
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 5
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587334&extension=ts&play_token=qiJ18aQ70c
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 6
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587333&extension=ts&play_token=NDfed7ax0E
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 7
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587332&extension=ts&play_token=MS4e5JSf9U
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 8
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587331&extension=ts&play_token=561gq4IVSv
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc93e4659504f52b.png" group-title="[LIVE]- ES┃ M+ LIGA CHAMPEONES",ES┃ M+ LIGA DE CAMPEONES 9
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587330&extension=ts&play_token=8mAZvqdHV1
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6a1d91398f4fcafc.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ REF FEDERACION FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1279612&extension=ts&play_token=CeN0PUJJW1
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6a1d91398f4fcafc.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ REF FEDERACION HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1279613&extension=ts&play_token=lWKANL1Kjc
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6a1d91398f4fcafc.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ REF FEDERACION
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1279614&extension=ts&play_token=UV11MLrb7U
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_40a54f5f531c4055.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ LA LIGA 4K UHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1044416&extension=ts&play_token=kiFzLWYGVW
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_40a54f5f531c4055.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ LA LIGA FHD HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=699397&extension=ts&play_token=ErvwtKsHjX
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_40a54f5f531c4055.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ LA LIGA FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=699395&extension=ts&play_token=tmom7djlwg
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5118b1ee3efa2d66.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ LA LIGA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587357&extension=ts&play_token=aWZNk8ZGUF
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5118b1ee3efa2d66.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ LA LIGA 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587356&extension=ts&play_token=SE1Dqob9LU
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5118b1ee3efa2d66.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ LA LIGA 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587355&extension=ts&play_token=en2AX0zm7V
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5118b1ee3efa2d66.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ LA LIGA 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587354&extension=ts&play_token=VylbzUMsrB
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5118b1ee3efa2d66.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ M+ LA LIGA TV 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897409&extension=ts&play_token=HqdkBYqvdm
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_968f04599fbda076.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ LA LIGA HYPERMOTION TV 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587349&extension=ts&play_token=6EO0iOFHr9
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_968f04599fbda076.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ LA LIGA HYPERMOTION TV 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587347&extension=ts&play_token=deXH3nahHn
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_968f04599fbda076.png" group-title="[LIVE]- ES┃ M+ LA LIGA",ES┃ LA LIGA HYPERMOTION TV 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587345&extension=ts&play_token=fprAk14Diy
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3ea3f0aed09abb6e.png" group-title="[LIVE]- ES┃ DAZN LA LIGA",ES┃ DAZN LA LIGA 1 FHD HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587366&extension=ts&play_token=JRVx2BmvoS
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3ea3f0aed09abb6e.png" group-title="[LIVE]- ES┃ DAZN LA LIGA",ES┃ DAZN LA LIGA 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587365&extension=ts&play_token=ZVWEYcDpbC
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3ea3f0aed09abb6e.png" group-title="[LIVE]- ES┃ DAZN LA LIGA",ES┃ DAZN LA LIGA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587364&extension=ts&play_token=3YpbsZYYEp
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3ea3f0aed09abb6e.png" group-title="[LIVE]- ES┃ DAZN LA LIGA",ES┃ DAZN LA LIGA 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587363&extension=ts&play_token=jXW10aIKgs
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3ea3f0aed09abb6e.png" group-title="[LIVE]- ES┃ DAZN LA LIGA",ES┃ DAZN LA LIGA 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587362&extension=ts&play_token=pKaw2Ka5tF
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3ea3f0aed09abb6e.png" group-title="[LIVE]- ES┃ DAZN LA LIGA",ES┃ DAZN LA LIGA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897414&extension=ts&play_token=FXKXz5QmVQ
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3ea3f0aed09abb6e.png" group-title="[LIVE]- ES┃ DAZN LA LIGA",ES┃ DAZN LA LIGA 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=897415&extension=ts&play_token=dsTELVFl8f
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 1 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304911&extension=ts&play_token=zvaZmyRgxD
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 2 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304912&extension=ts&play_token=lHBhy8DSaQ
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 3 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304913&extension=ts&play_token=msSskYLzTx
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 4 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304914&extension=ts&play_token=VekahDvJtH
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 5 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304915&extension=ts&play_token=izIQNXRy4m
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 6 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304916&extension=ts&play_token=64moiXa8T2
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 7 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304917&extension=ts&play_token=QPn2hBcnKs
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 8 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304918&extension=ts&play_token=jlyMi6dMyq
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 9 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304919&extension=ts&play_token=izDbXECy31
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 10 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304920&extension=ts&play_token=XMNBSauCst
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 12 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304922&extension=ts&play_token=xu4Ut8k69F
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 13 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304923&extension=ts&play_token=X6YRF0LroC
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1d641ea1b4bac834.png" group-title="[LIVE]- ES┃ LA LIGA+",ES┃ LA LIGA+ 14 (EVENTOS)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1304924&extension=ts&play_token=ZMhNlm3ehA
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_261c7e77dc53868c.png" group-title="[LIVE]- UK┃ BEIN SPORTS",☰☰☰☰ UK┃ BEIN SPORTS EN LIVE ☰☰☰☰
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313532&extension=ts&play_token=u3LIPHiHRP
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_726dd702e7893404.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 1 EN FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313533&extension=ts&play_token=X80rSFpIhF
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3200f62c414b3b5.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 2 EN FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313534&extension=ts&play_token=cVCo8NYEvW
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_726dd702e7893404.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 1 EN FHD HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313535&extension=ts&play_token=HRvxnWnfJP
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3200f62c414b3b5.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 2 EN FHD HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313536&extension=ts&play_token=U119fFbGvg
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_726dd702e7893404.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 1 EN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313537&extension=ts&play_token=vYBxX6Z1Op
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3200f62c414b3b5.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 2 EN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313538&extension=ts&play_token=2s5K5krDrR
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_726dd702e7893404.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 1 EN SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313539&extension=ts&play_token=9yKhVNL7Wm
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3200f62c414b3b5.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 2 EN SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313540&extension=ts&play_token=ZH7pYfDY8T
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_261c7e77dc53868c.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ ☰☰☰☰ ┃UK┃ BEIN SPORTS EN 4K (MATCH TIME) ☰☰☰☰
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313541&extension=ts&play_token=RRIJKxSlDw
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_726dd702e7893404.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 1 4K EN FHD (MATCH TIME)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313559&extension=ts&play_token=74vD1TYpUp
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3200f62c414b3b5.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ EIN SPORTS 2 4K EN FHD (MATCH TIME)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313560&extension=ts&play_token=XTquMBym56
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_726dd702e7893404.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 1 4K EN HEVC FHD (MATCH TIME)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313561&extension=ts&play_token=lyKoOhai1W
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3200f62c414b3b5.png" group-title="[LIVE]- UK┃ BEIN SPORTS",UK┃ BEIN SPORTS 2 4K EN HEVC FHD (MATCH TIME)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1313562&extension=ts&play_token=VrIU6ki0up
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ ☰☰☰☰ ┃UK┃ HUB PREMIER PPV ☰☰☰☰
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314076&extension=ts&play_token=T2bpIg4vkv
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 2 4K UHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314088&extension=ts&play_token=nK4YKyXwsY
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314077&extension=ts&play_token=rcdCnvzlEr
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7e8623d5d27943dd.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314078&extension=ts&play_token=kBduaViIcf
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be3ebe3aff8a247d.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314079&extension=ts&play_token=cBauAfWCaA
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dfdfb2682c6c0efd.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 4 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314080&extension=ts&play_token=gWByBB9pEL
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3b5a69e028b48650.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 5 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314081&extension=ts&play_token=ihiswVahs0
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2bb26fd16f020532.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 6 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314082&extension=ts&play_token=8q6pe0mjiB
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_27535802cb67c16d.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 7 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314083&extension=ts&play_token=B5Mc6nsQnC
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f82b68d422080411.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 8 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314084&extension=ts&play_token=W0yZ6K2I6y
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_539b9ee850e5375d.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 9 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314085&extension=ts&play_token=RIMzvkRF5I
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_95acd9796738b850.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 10 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314086&extension=ts&play_token=GlyBAf9tlX
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ad19355a5d777823.png" group-title="[LIVE]- UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 11 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=1314087&extension=ts&play_token=4yL0dMqSLL
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 01 - Beşiktaş vs Hapoel Be'er Sheva 17:45pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830068&extension=ts&play_token=ZHFOct7mbA
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 02 - Celta Vigo vs Bournemouth 17:45pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830067&extension=ts&play_token=fbMbphc4Wx
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 03 - Dinamo Zagreb vs Bayer 04 Leverkusen 17:45pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830066&extension=ts&play_token=2WAj8y7S2E
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 04 - Marseille vs Levski Sofia 17:45pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830065&extension=ts&play_token=jeQSBIEJ9P
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 05 - Olympiakos vs AC Milan 17:45pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830064&extension=ts&play_token=Kb9ALcVR2n
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 06 - Red Bull Salzburg vs Ararat-Armenia 17:45pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830063&extension=ts&play_token=kzPJTqfoe8
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 07 - Union Saint-Gilloise vs Lech Poznań 17:45pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830062&extension=ts&play_token=44WkMqYUbE
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 08 - Viktoria Plzeň vs Benfica 17:45pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830061&extension=ts&play_token=HJZBotcRwn
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 09 - Crystal Palace vs Real Sociedad 20:00pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830060&extension=ts&play_token=odZOaXcbJ9
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 10 - Ferencváros vs Celje 20:00pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830059&extension=ts&play_token=EUtdnZB5JS
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830058&extension=ts&play_token=C5UHxBq7dH
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 12 - Juventus vs Omonia Nicosia 20:00pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830057&extension=ts&play_token=H8Tjhkl77i
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 13 - NEC Nijmegen vs Rennes 20:00pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830056&extension=ts&play_token=hrtkHGUfJ5
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="[LIVE]- UK┃ UEFA EVENTS",UEFA | 14 - OFI Crete vs Anderlecht 20:00pm
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=830055&extension=ts&play_token=qy5fPX6KxC
