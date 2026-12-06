@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1,tru4k
+https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/tru4k.m3u
 #EXTINF:-1,main2029prseuq30
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/main2029.m3u
 #EXTINF:-1,6bg
@@ -31,8 +33,6 @@ https://raw.githubusercontent.com/Wahidbsd/GameXDZ/refs/heads/Main/next.m3u
 https://raw.githubusercontent.com/raid35/Arab/refs/heads/main/S_apk.m3u
 #EXTINF:-1,smmstplus
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/Smartplus.m3u
-#EXTINF:-1,true4kdress10
-https://raw.githubusercontent.com/Wahidbsd/drgbzchrld/refs/heads/Main/true4kdress10.m3u
 #EXTINF:-1,plmerspro2
 https://raw.githubusercontent.com/Wahidbsd/ai/refs/heads/Main/palmarspro2.m3u
 #EXTINF:-1,solosp
