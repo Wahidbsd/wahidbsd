@@ -1,6 +1,5 @@
 #EXTM3U
-#EXTINF:-1,azer
-https://raw.githubusercontent.com/Wahidbsd/usmh/refs/heads/Main/secuxyz.m3u
+
 #EXTINF:-1,7184VKWout
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/7184VKW.m3u
 #EXTINF:-1,tru4k
@@ -23,13 +22,10 @@ https://gist.githubusercontent.com/Wahidbsd/0f4a2c3d26dd566ca0754de6c60db5d3/raw
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1100.m3u
 #EXTINF:-1,pronetimeshift
 https://raw.githubusercontent.com/Wahidbsd/ai/refs/heads/Main/pronetimeshif.m3u
-#EXTINF:-1,pronet22
-https://raw.githubusercontent.com/Wahidbsd/ai/refs/heads/Main/pronet22.m3u
 #EXTINF:-1,smmstplus
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/Smartplus.m3u
 #EXTINF:-1,plmerspro2
 https://raw.githubusercontent.com/Wahidbsd/ai/refs/heads/Main/palmarspro2.m3u
-
 #EXTINF:-1,ibo2028
 https://raw.githubusercontent.com/Wahidbsd/usmh/refs/heads/Main/Ibo2028.m3u
 #EXTINF:-1,duel10octoberhls
