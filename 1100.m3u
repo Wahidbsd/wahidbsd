@@ -15,8 +15,6 @@ https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/qumistore.m3
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1102.m3u
 #EXTINF:-1,d
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1101.m3u
-#EXTINF:-1,Mybirdhouse
-https://raw.githubusercontent.com/Wahidbsd/GameXDZ/refs/heads/Main/Assets/Mybirdhouse.m3u
 #EXTINF:-1,smartplushlsgit
 https://gist.githubusercontent.com/Wahidbsd/0f4a2c3d26dd566ca0754de6c60db5d3/raw/478244eb04268465f8e171c36982d2faa42c8d85/Smartplus.m3u
 #EXTINF:-1,Deleted
@@ -25,15 +23,11 @@ https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1100.m3u
 https://raw.githubusercontent.com/Wahidbsd/ai/refs/heads/Main/pronetimeshif.m3u
 #EXTINF:-1,pronet22
 https://raw.githubusercontent.com/Wahidbsd/ai/refs/heads/Main/pronet22.m3u
-#EXTINF:-1,nexisstalker
-https://raw.githubusercontent.com/Wahidbsd/GameXDZ/refs/heads/Main/next.m3u
-
 #EXTINF:-1,smmstplus
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/Smartplus.m3u
 #EXTINF:-1,plmerspro2
 https://raw.githubusercontent.com/Wahidbsd/ai/refs/heads/Main/palmarspro2.m3u
-#EXTINF:-1,premiumhub
-https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/premiumhub.m3u
+
 #EXTINF:-1,ibo2028
 https://raw.githubusercontent.com/Wahidbsd/usmh/refs/heads/Main/Ibo2028.m3u
 #EXTINF:-1,duel10octoberhls
