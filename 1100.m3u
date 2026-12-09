@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1101.m3u
 #EXTINF:-1,smartplushlsgit
 https://gist.githubusercontent.com/Wahidbsd/0f4a2c3d26dd566ca0754de6c60db5d3/raw/478244eb04268465f8e171c36982d2faa42c8d85/Smartplus.m3u
 
-EXTINF:-1 .tvg-name="1100" tvg-logo="https://i.imgur.com/xuId6Os.png" group-title="1100", link 
+#EXTINF:-1 .tvg-name="1100" tvg-logo="https://i.imgur.com/xuId6Os.png" group-title="1100", link 
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1100.m3u
 
 #EXTINF:-1,pronetimeshift
