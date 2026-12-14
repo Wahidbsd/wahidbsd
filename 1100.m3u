@@ -9,8 +9,8 @@ https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/qumistore.m3
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1102.m3u
 #EXTINF:-1,d
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1101.m3u
-
-
+#EXTINF:-1,clubibo
+https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/clubibo.m3u
 #EXTINF:-1 .tvg-name="1100" tvg-logo="https://i.imgur.com/xuId6Os.png" group-title="1100", link 
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1100.m3u
 
