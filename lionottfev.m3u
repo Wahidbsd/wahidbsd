@@ -1,0 +1,509 @@
+﻿#EXTM3U
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1166286.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] TF1+ STAR ACADEMY FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1166286&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1149251.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] TF1 UHD/4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1149251&extension=ts&play_token=DD0vo8cb34&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1149250.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] TF1 HDR/UHD/4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1149250&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/820880.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] TF1 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=820880&extension=ts&play_token=hajRrQkYJx&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1149249.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] FRANCE 2 HDR/UHD/4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1149249&extension=ts&play_token=hhIBfoLDvW&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1149248.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] FRANCE 2 UHD/4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1149248&extension=ts&play_token=n3IGHrPUG0&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/820878.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] FRANCE 2 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=820878&extension=ts&play_token=0jNwmwDHPT&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1149247.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] FRANCE 3 UHD/4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1149247&extension=ts&play_token=pGmEt7zfky&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/820877.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] FRANCE 3 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=820877&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/820876.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] FRANCE 4 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=820876&extension=ts&play_token=SzoX3cHhLW&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/820875.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] FRANCE 5 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=820875&extension=ts&play_token=YazU1vGSma&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1149246.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] M6 UHD/4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1149246&extension=ts&play_token=3BomTxgJQe&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/820874.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] M6 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=820874&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/820873.png" group-title="[LIVE]- FRANCE FHD | TV",[FR] ARTE FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=820873&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 1 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410044&extension=ts&play_token=2A19lV3ckd&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 2 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410043&extension=ts&play_token=A73QELdUJV&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 3 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410042&extension=ts&play_token=gMWejgkcuN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 4 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410041&extension=ts&play_token=FTD4dC8DSv&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 5 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410040&extension=ts&play_token=DKNq5ynVp4&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 6 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410039&extension=ts&play_token=sEiCVt3gPE&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 7 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410038&extension=ts&play_token=pyu5Uqbdku&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 8 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410037&extension=ts&play_token=exp9zq6Ldg&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 9 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410036&extension=ts&play_token=axLtnKtxQ9&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 10 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410035&extension=ts&play_token=4KOOW4bbnG&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 11 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410034&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- FR DAZN LA LIGA | TV",FR - DAZN 12 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1410033&extension=ts&play_token=O6xmqK2Iwt&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150880.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 1
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150880&extension=ts&play_token=PQalbgDp2o&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150879.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 2
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150879&extension=ts&play_token=e7Qo8sWn6A&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150878.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 3
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150878&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150877.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 4
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150877&extension=ts&play_token=QB1Kl4xDat&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150876.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 5
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150876&extension=ts&play_token=Kl3fzNHFyI&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150875.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 6
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150875&extension=ts&play_token=fq75Kak5ru&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150874.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 7
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150874&extension=ts&play_token=TJsMtLpRCw&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150873.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 8
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150873&extension=ts&play_token=mkcPlR4QTM&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150872.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 9
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150872&extension=ts&play_token=STaocmnRqO&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150871.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 10
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150871&extension=ts&play_token=kQvIW3s5RC&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150870.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 11
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150870&extension=ts&play_token=LP77eNXMkM&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150869.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 12
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150869&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150868.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 13
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150868&extension=ts&play_token=HOCXuBA0Ph&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150867.png" group-title="[LIVE]- FR CANAL+ LIVE | TV",[FR] CANAL+ LIVE 14
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1150867&extension=ts&play_token=ZRjipxI9KS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/logos/1338926.png" group-title="[LIVE]- FR SPORTS | TV",[FR] CANAL+ CAN
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1338926&extension=ts&play_token=NuUTkzcdPo&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832133.png" group-title="[LIVE]- FR SPORTS | TV",[FR] SPORT EN FRANCE HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832133&extension=ts&play_token=iEMn9w12J5&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832132.png" group-title="[LIVE]- FR SPORTS | TV",[FR] AUTOMOTO FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832132&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832131.png" group-title="[LIVE]- FR SPORTS | TV",[FR] AUTOMOTO HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832131&extension=ts&play_token=c2bfHLXxne&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832130.png" group-title="[LIVE]- FR SPORTS | TV",[FR] AUTOMOTO SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832130&extension=ts&play_token=ivQEj1PIVV&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832129.png" group-title="[LIVE]- FR SPORTS | TV",[FR] EQUIDIA FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832129&extension=ts&play_token=svtmU8zjAW&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832128.png" group-title="[LIVE]- FR SPORTS | TV",[FR] EQUIDIA HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832128&extension=ts&play_token=huGP8juFeq&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832127.png" group-title="[LIVE]- FR SPORTS | TV",[FR] EQUIDIA SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832127&extension=ts&play_token=ze5wpyfpEh&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832126.png" group-title="[LIVE]- FR SPORTS | TV",[FR] L'EQUIPE 21 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832126&extension=ts&play_token=IpEniTlNMS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1086998.png" group-title="[LIVE]- FR SPORTS | TV",[FR] L'EQUIPE 1 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1086998&extension=ts&play_token=geExeFWDyu&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1086999.png" group-title="[LIVE]- FR SPORTS | TV",[FR] L'EQUIPE 2 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1086999&extension=ts&play_token=2PbEW4r8ZB&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832125.png" group-title="[LIVE]- FR SPORTS | TV",[FR]  INFOSPORT+ FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832125&extension=ts&play_token=TR1WacPRaN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832124.png" group-title="[LIVE]- FR SPORTS | TV",[FR] INFOSPORT+ H265
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832124&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832123.png" group-title="[LIVE]- FR SPORTS | TV",[FR] INFOSPORT+ HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832123&extension=ts&play_token=pAXNt3Req1&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831968.png" group-title="[LIVE]- FR CINEMA | TV",[FR] WARNER TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831968&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831959.png" group-title="[LIVE]- FR CINEMA | TV",[FR] SYFY HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831959&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831975.png" group-title="[LIVE]- FR CINEMA | TV",[FR] CANAL+ CINEMA HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831975&extension=ts&play_token=HCrZoLm3hu&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831976.png" group-title="[LIVE]- FR CINEMA | TV",[FR]  CANAL+ HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831976&extension=ts&play_token=kRSlnc1Y3G&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/832223.png" group-title="[LIVE]- FR CINEMA | TV",[FR] CANAL+ BOX OFFICE HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=832223&extension=ts&play_token=KlLloLLOjX&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831974.png" group-title="[LIVE]- FR CINEMA | TV",[FR] CANAL+ KIDS HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831974&extension=ts&play_token=Px41ufvWJl&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831876.png" group-title="[LIVE]- FR CINEMA | TV",[FR] CINE+ PREMIER HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831876&extension=ts&play_token=qEejQNapHO&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831874.png" group-title="[LIVE]- FR CINEMA | TV",[FR] CINE+ FRISSON HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831874&extension=ts&play_token=OB3vov0soR&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831872.png" group-title="[LIVE]- FR CINEMA | TV",[FR] CINE+ EMOTION HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831872&extension=ts&play_token=GVx1Plncr3&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831870.png" group-title="[LIVE]- FR CINEMA | TV",[FR] CINE+ FAMIZ HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831870&extension=ts&play_token=FJj3tq1Pz5&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831868.png" group-title="[LIVE]- FR CINEMA | TV",[FR] CINE+ CLUB HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831868&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831866.png" group-title="[LIVE]- FR CINEMA | TV",[FR] CINE+ CLASSIC HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831866&extension=ts&play_token=d4AmQROsn2&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831860.png" group-title="[LIVE]- FR CINEMA | TV",[FR] OCS CHOC HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831860&extension=ts&play_token=yWsNlq15eG&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831856.png" group-title="[LIVE]- FR CINEMA | TV",[FR] TCM CINEMA HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831856&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831980.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] RMC DECOUVERTE HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831980&extension=ts&play_token=gtP7eLyKBN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831979.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] RMC STORY HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831979&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831972.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] CANAL+ DOCS HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831972&extension=ts&play_token=o6odCTsCZN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831957.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] MY CUISINE HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831957&extension=ts&play_token=4PtljdN35p&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831951.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] PLANETE+ HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831951&extension=ts&play_token=ebd9arMmge&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831950.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] PLANETE+ CRIME HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831950&extension=ts&play_token=og5ekijjPw&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831949.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] PLANETE+ AVENTURE HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831949&extension=ts&play_token=dyUegGDcAa&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831948.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] DISCOVERY CHANNEL HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831948&extension=ts&play_token=tKWu7iaEvb&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831947.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] DISCOVERY SCIENCE HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831947&extension=ts&play_token=oP54wgM8E7&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831946.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] DISCOVERY ID HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831946&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831945.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] NAT GEO WILD HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831945&extension=ts&play_token=OEwGYPaeD6&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831944.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] NATIONAL GEO HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831944&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831943.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] USHUAIA TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831943&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/831942.png" group-title="[LIVE]- FR DOCUMENTAIRE | TV",[FR] TREK HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=831942&extension=ts&play_token=uQmr5PdI26&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 1 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277234&extension=ts&play_token=zp0VEvUho1&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 2 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277233&extension=ts&play_token=bN1CJ0pLXZ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 3 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277232&extension=ts&play_token=MB7OcZh6BS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 4 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277231&extension=ts&play_token=6Q6w5MjNZW&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 5 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277230&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 6 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277229&extension=ts&play_token=sJ4T4rlh3y&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 7 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277228&extension=ts&play_token=wZV0fsuuIr&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 8 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277227&extension=ts&play_token=xgLfw2oDw7&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 9 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277226&extension=ts&play_token=LGug0T0ek7&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 10 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277225&extension=ts&play_token=CtE9A4644Z&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 11 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277224&extension=ts&play_token=fzHuEq47xR&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 12 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277223&extension=ts&play_token=Xhk3t0TRAy&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 13 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277222&extension=ts&play_token=sUzVc05SEV&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="[LIVE]- [AR] DAZN PPV",AR: DAZN PPV 14 - NO EVENT STREAMING - | 8K EXCLUSIVE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1277221&extension=ts&play_token=6dTgq7iygS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016906.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS GLOBAL UHD  8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016906&extension=ts&play_token=XWyaDLEJnZ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016905.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS NEWS UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016905&extension=ts&play_token=Ws6KiyNoEA&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016907.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS1UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016907&extension=ts&play_token=NgYgd5fmaj&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016908.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS2 UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016908&extension=ts&play_token=Jb1zlzWVsE&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016909.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS3 UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016909&extension=ts&play_token=N7vwZPheJZ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016910.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS4 UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016910&extension=ts&play_token=laRQzm3Zzy&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016911.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS5 UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016911&extension=ts&play_token=1dFZ05JARW&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016912.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS6 UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016912&extension=ts&play_token=xI2sw2mJQF&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016913.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS7 UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016913&extension=ts&play_token=K5ilgiHT9l&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016914.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS8 UHD  8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016914&extension=ts&play_token=TQeXmWKoBZ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016915.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS9 UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016915&extension=ts&play_token=6cb3j2IMbA&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016918.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS XTRA1 UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016918&extension=ts&play_token=rwToZ11Cjo&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016919.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS XTRA 2 UHD 8K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016919&extension=ts&play_token=tWJX2CYHT9&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016920.png" group-title="[LIVE]- [AR] BEIN SPORTS G 8K",BEIN SPORTS 1 UHD 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1016920&extension=ts&play_token=0y2gretsv2&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156649.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS 1 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156649&extension=ts&play_token=kyh7X2Zd4d&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156648.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS 2 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156648&extension=ts&play_token=kynTVwj047&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156647.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS 3 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156647&extension=ts&play_token=cqk1WwZ3wL&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156646.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS 4 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156646&extension=ts&play_token=wM6dYmxqDv&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156645.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS 5 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156645&extension=ts&play_token=ygHRD3nIxV&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156644.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS 6 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156644&extension=ts&play_token=JvAvaGMolN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156643.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS 7 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156643&extension=ts&play_token=VrAnBFU20J&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156642.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS 8 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156642&extension=ts&play_token=vpwfh1BAN8&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156641.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS 9 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156641&extension=ts&play_token=tuLYoJhiU4&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1156640.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS ENGLISH 1 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156640&extension=ts&play_token=hOOKctaLis&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156639.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS ENGLISH 2 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156639&extension=ts&play_token=Fn22wABg4w&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156638.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS XTRA 1 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156638&extension=ts&play_token=3GXdvcDKT4&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156637.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS XTRA 2 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156637&extension=ts&play_token=Te9gnbIZNQ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156636.png" group-title="[LIVE]- [AR] BEIN SPORTS NX",[AR] BEIN SPORTS XTRA 3 720
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1156636&extension=ts&play_token=xwtvmt0RjG&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178456.png" group-title="[LIVE]- [AR] BEIN SPORTS",####### BEIN SPORTS ᴴᴰ #######
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178456&extension=ts&play_token=DtJSmAjge8&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178455.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS NEWS ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178455&extension=ts&play_token=i2Sk7SFu8i&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1178454.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS GLOBAL ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178454&extension=ts&play_token=KSHpevYVAd&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178453.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 1 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178453&extension=ts&play_token=mqxucGx2KH&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178452.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 2 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178452&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178451.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 3 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178451&extension=ts&play_token=zWZ7m9yiG8&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178450.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 4 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178450&extension=ts&play_token=oxKcsRFXS1&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178449.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 5 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178449&extension=ts&play_token=gHCcK8xKGE&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178448.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 6 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178448&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178447.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 7 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178447&extension=ts&play_token=NTOb6Mw5m8&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178446.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 8 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178446&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178445.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 9 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178445&extension=ts&play_token=fvWCMmWOJA&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178444.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 1 XTRA ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178444&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178443.png" group-title="[LIVE]- [AR] BEIN SPORTS",8K - BEIN SPORTS 2 XTRA ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178443&extension=ts&play_token=RGXabejXUf&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987846.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",##### BEIN SPORTS ᵁᴴᴰ #####
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987846&extension=ts&play_token=F934dY3cOi&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987833.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS AFC UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987833&extension=ts&play_token=7BXf2IPc3q&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987832.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 1 AFC UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987832&extension=ts&play_token=LA7TrEMeH4&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987831.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 2 AFC UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987831&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987845.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987845&extension=ts&play_token=qIrzHeEuXk&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987844.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 2 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987844&extension=ts&play_token=QZKytBRq2Q&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987843.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 3 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987843&extension=ts&play_token=WgO6PZzvVx&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987842.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 4 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987842&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987841.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 5 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987841&extension=ts&play_token=oyCf6DM3tl&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987840.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 6 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987840&extension=ts&play_token=z2w92TNdrJ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987839.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 7 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987839&extension=ts&play_token=FbaOUjWcZc&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987838.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 8 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987838&extension=ts&play_token=iJeUEZETqQ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987837.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS 9 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987837&extension=ts&play_token=S3lTytfkWi&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987836.png" group-title="[LIVE]- [AR] BEIN SPORTS UHD",BEIN SPORTS XTRA 1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=987836&extension=ts&play_token=TXabUiLvXh&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/653635.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",##### BEIN SPORTS 4K #####
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=653635&extension=ts&play_token=4hr8t8fml1&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1096850.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1434130&extension=ts&play_token=SOvn26RZLC&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1096850.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS AR 4K  [EVENT]
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1096850&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/TOD.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",TOD 360 ULTRA 4K ( EVENT ONLY )
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=973395&extension=ts&play_token=dmDSnUUh9z&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/653633.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS GLOBAL 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=653633&extension=ts&play_token=7ASENIpO8u&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/653634.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS NEWS 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=653634&extension=ts&play_token=D4u150zLMH&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/958682.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS 1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=958682&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/958683.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS 2 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=958683&extension=ts&play_token=1DNC8wJNSS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/958684.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS 3 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=958684&extension=ts&play_token=cAsrKTl4zI&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/653626.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS 1 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=653626&extension=ts&play_token=ScY7wV2rAQ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/653625.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS 2 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=653625&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/653624.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS 3 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=653624&extension=ts&play_token=3BB9jVR2z5&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/653623.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS 4 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=653623&extension=ts&play_token=k6nDEVRFYp&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/653622.png" group-title="[LIVE]- [AR] BEIN SPORTS 4K",BEIN SPORTS 5 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=653622&extension=ts&play_token=QboS12vXcg&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/BEINOD.png" group-title="[LIVE]- [AR] BEIN PREMIUM",##### AR - BEIN OD #####
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594506&extension=ts&play_token=gdXk8zhlZM&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/594493.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN BARAM HEVC
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594493&extension=ts&play_token=sh2iI67AV8&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/594494.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN BARAM UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594494&extension=ts&play_token=iq2PdD2OqT&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/594492.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN BARAM HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594492&extension=ts&play_token=CGS12a1g8h&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/594491.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN BARAM SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594491&extension=ts&play_token=xYd20Eq2F1&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/BEINOD.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN OD 1 KIDS UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594497&extension=ts&play_token=JB5Vdt3j5p&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/BEINOD.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN OD 2 KIDS UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594496&extension=ts&play_token=akvYDYlG3P&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/BEINOD.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN OD 3 KIDS UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594495&extension=ts&play_token=h0PyeW5KFk&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/594489.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN BOX OFFICE 1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594489&extension=ts&play_token=zs1F6Cztrh&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/594488.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN BOX OFFICE 1 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594488&extension=ts&play_token=KInILlZjR1&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/594486.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN BOX OFFICE 2 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594486&extension=ts&play_token=jw7SWS5dVO&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/594485.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN BOX OFFICE 2 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594485&extension=ts&play_token=xOv9z8SnXv&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/BEINOD.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN OD 1 MOVIES UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594505&extension=ts&play_token=sGC1qhivZN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/BEINOD.png" group-title="[LIVE]- [AR] BEIN PREMIUM",[AR] BEIN OD 2 MOVIES UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=594504&extension=ts&play_token=rFsw7jL5Li&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/862854.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",##### BEIN ENTERTAINMENT #####
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862854&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/862835.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN ANIMAL PLANET HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862835&extension=ts&play_token=N23gfR1KuM&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/862831.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN BABY TV HD AR
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862831&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/862829.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN BARAEM KIDS
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862829&extension=ts&play_token=EtobYe6qlH&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/862837.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN BBC EARTH HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862837&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/862826.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN BOOMERANG HD AR
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862826&extension=ts&play_token=O9tmpxHUGF&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/862824.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN CARTOON NETWORK HD AR
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862824&extension=ts&play_token=XuuSq73txh&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/862847.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN DRAMA HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862847&extension=ts&play_token=HTuN1x7sfR&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/862844.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN FATAFEET HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862844&extension=ts&play_token=Ni91hAXe4s&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/862846.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN FOOD NETWORK HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862846&extension=ts&play_token=GJz1431DFB&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/862840.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN FOX ACTION HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862840&extension=ts&play_token=oxoQgMgMiK&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/862841.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN FOX MOVIES HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862841&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/862845.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN GOURMET HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862845&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/862832.png" group-title="[LIVE]- [AR] BEIN ENTERTAINMENT",BEIN HGTV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=862832&extension=ts&play_token=X1KCjru4VN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 1 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1341000&extension=ts&play_token=5hgSXjYCpz&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 2 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340999&extension=ts&play_token=AVQGZRWpw2&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 3 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340998&extension=ts&play_token=4RVIFYgQyL&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 4 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340997&extension=ts&play_token=uN0erp2GMA&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 5 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340996&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 6 4K
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340995&extension=ts&play_token=pJykfFYNTZ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 1 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340994&extension=ts&play_token=xIq5Cdqqjk&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 2 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340993&extension=ts&play_token=rptcd7Ca8m&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 3 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340992&extension=ts&play_token=W0rELOUWJ6&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 4 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340991&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-TURKEY.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 5 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340990&extension=ts&play_token=yzxOJjHTg2&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-TURKEY.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 6 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340989&extension=ts&play_token=gAj3QSsFxV&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-TURKEY.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 1 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340988&extension=ts&play_token=o5PIkFXsSR&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-TURKEY.png" group-title="[LIVE]- [AR] ALWAN SPORT",AR - ALWAN SPORT 2 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340987&extension=ts&play_token=y3mtCImi4L&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761731.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",###### STARZPLAY SPORT ######
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=761731&extension=ts&play_token=P560E7u94P&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761732.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] STARZPLAY / AD SPORT 1 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=761732&extension=ts&play_token=0uoea6W5b5&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761733.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] STARZPLAY / AD SPORT 2 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=761733&extension=ts&play_token=WX2O7C6nYO&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761734.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] STARZPLAY / AD SPORT 3 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=761734&extension=ts&play_token=JiF6WyuQX4&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761735.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] STARZPLAY / AD SPORT 4 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=761735&extension=ts&play_token=SzNYbjmrLH&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761736.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] STARZPLAY / AD SPORT 5 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=761736&extension=ts&play_token=RvJ4ZhMDjB&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765041.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] STARZPLAY / AD SPORTS 1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=765041&extension=ts&play_token=T708wtVth1&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765042.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] STARZPLAY / AD SPORTS 2 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=765042&extension=ts&play_token=jnoXdUL6cj&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765043.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] STARZPLAY / AD SPORTS 3 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=765043&extension=ts&play_token=brgvxapaHN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765044.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] AD SPORT ASIA 1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=765044&extension=ts&play_token=lPuh4W9Yma&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765045.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] AD SPORT ASIA 1 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=765045&extension=ts&play_token=hCJj3Oz9Cp&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765046.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] AD SPORT ASIA 2 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=765046&extension=ts&play_token=XoL6ecgUaU&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765047.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] AD SPORT ASIA 2 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=765047&extension=ts&play_token=WaO32DSGPN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765048.png" group-title="[LIVE]- [AR] STARZPLAY & ADSPORTS",[AR] ABU DHABI SPORT1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=765048&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] JAWWY TV UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724291&extension=ts&play_token=7i0arHZlGL&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] YAHALA UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724290&extension=ts&play_token=eWFD9BzkwE&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] YAHALA AFLAM UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724289&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] YAHALA BIL ARABI UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724288&extension=ts&play_token=k2UAOT2KhE&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] ALYAWM UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724285&extension=ts&play_token=B0bupL4tyN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] SAFWAH UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724284&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] FAN UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724283&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] CINEMA 1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724282&extension=ts&play_token=nI0RdxMZ0u&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] CINEMA 2 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724281&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] ART HEKAYAT 1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724280&extension=ts&play_token=if2EDT1NZx&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] ART HEKAYAT 2 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724279&extension=ts&play_token=6sRr00HX4n&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] ART AFLAM 1 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724278&extension=ts&play_token=TPmwCB00cz&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] ART AFLAM 2 UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724277&extension=ts&play_token=0q2Zuo51kn&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/OSN-OSN.png" group-title="[LIVE]- [AR] OSN",[OSN] ART CINEMA UHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=724276&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/757138.png" group-title="[LIVE]- [AR] AL FAJER",##### AL FAJER #####
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=757138&extension=ts&play_token=oFIsRCPWF3&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/722810.png" group-title="[LIVE]- [AR] AL FAJER",[AR] AJYAL TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=722810&extension=ts&play_token=1j9r3ksei4&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/722820.png" group-title="[LIVE]- [AR] AL FAJER",[AR] HORIYAA RIYADIA HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=722820&extension=ts&play_token=majkF3feMR&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/722811.png" group-title="[LIVE]- [AR] AL FAJER",[AR] SALAM TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=722811&extension=ts&play_token=LjtN5DGPHq&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",##### STARS PLAY 4K #####
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908095&extension=ts&play_token=1MhPGOalTF&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] IIKS LANS
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908076&extension=ts&play_token=SFjFWrETcj&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] AL AJHAR
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908089&extension=ts&play_token=EtnIR7ENWQ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] ALZAND
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908090&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR]  ALNAAR BIALNAAR
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908091&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] ALNUKRAN
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908077&extension=ts&play_token=MCGN9T0JoV&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR]  JITU SALIMA
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908078&extension=ts&play_token=L5YgzL1qJZ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] HADRAT ALEUMDA
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908079&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] KHARIF EUMAR
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908092&extension=ts&play_token=LRtM6YGasr&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] ZIQAQ ALJINI
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=iononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908093&extension=ts&play&extension=ts&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] SATUHIM
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908080&extension=ts&play_token=9swyPCos6t&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] SIRUH BATIE
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908081&extension=ts&play_token=OgIcaJINLy&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] SUQ ALKANTU
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908082&extension=ts&play_token=dVxDbuz18o&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/STARZ--PLAY.png" group-title="[LIVE]- [AR] STARZPLAY",[AR] EUMLAT NADIRA
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=908083&extension=ts&play_token=FTqIR5DQ5b&sn2=
