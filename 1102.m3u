@@ -28,7 +28,25 @@ https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/1102.m3u
 #EXTINF:-1,eagle
 https://raw.githubusercontent.com/Wahidbsd/wahidbsd/refs/heads/Main/eaglemeru.m3u
 
-
+#EXTM3U
+#EXTINF:-1 tvg-id="bein_sport_1_fhd" tvg-name="beIN Sports 1 FHD" tvg-logo="" group-title="beIN Sports",beIN Sports 1 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="bein_sport_2_fhd" tvg-name="beIN Sports 2 FHD" tvg-logo="" group-title="beIN Sports",beIN Sports 2 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 tvg-id="bein_sport_3_fhd" tvg-name="beIN Sports 3 FHD" tvg-logo="" group-title="beIN Sports",beIN Sports 3 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 tvg-id="bein_sport_4_fhd" tvg-name="beIN Sports 4 FHD" tvg-logo="" group-title="beIN Sports",beIN Sports 4 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 tvg-id="bein_sport_5_fhd" tvg-name="beIN Sports 5 FHD" tvg-logo="" group-title="beIN Sports",beIN Sports 5 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 tvg-id="bein_sport_6_fhd" tvg-name="beIN Sports 6 FHD" tvg-logo="" group-title="beIN Sports",beIN Sports 6 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 tvg-id="bein_sport_7_fhd" tvg-name="beIN Sports 7 FHD" tvg-logo="" group-title="beIN Sports",beIN Sports 7 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 tvg-id="bein_sport_8_fhd" tvg-name="beIN Sports 8 FHD" tvg-logo="" group-title="beIN Sports",beIN Sports 8 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 tvg-id="bein_sport_9_fhd" tvg-name="beIN Sports 9 FHD" tvg-logo="" group-title="beIN Sports",beIN Sports 9 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
 
 
 #
